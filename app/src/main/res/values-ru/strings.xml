@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="card_title">Ваш спутник для чтения</string>
+    <string name="card_desc">Перевод манги, манхвы, маньхуа, веб-тунов и комиксов.</string>
+    <string name="tag_noads">Без рекламы</string>
+    <string name="tag_nosub">Без подписки</string>
+    <string name="tag_private">Конфиденциально</string>
+    <string name="sec_languages">ЯЗЫКИ</string>
+    <string name="sec_reading">ЧТЕНИЕ</string>
+    <string name="sec_appearance">ВНЕШНИЙ ВИД</string>
+    <string name="lbl_source">Язык оригинала</string>
+    <string name="lbl_target">Переводить на</string>
+    <string name="lbl_ui">Язык интерфейса</string>
+    <string name="auto_detect">Определять автоматически</string>
+    <string name="wifi_title">Загружать только по Wi-Fi</string>
+    <string name="wifi_sub">Языковые модели загружаются только один раз</string>
+    <string name="test_image">Проверить на изображении</string>
+    <string name="palette_title">Сливовая палитра</string>
+    <string name="sw_plum">Слива</string>
+    <string name="sw_purple">Фиолетовый</string>
+    <string name="sw_green">Зелёный</string>
+    <string name="sw_lavender">Лавандовый</string>
+    <string name="btn_activate">ВКЛЮЧИТЬ PLUMI</string>
+    <string name="btn_stop">Остановить</string>
+    <string name="status_ready">Готово к настройке</string>
+    <string name="status_active">PLUMI работает. Откройте свой комикс.</string>
+    <string name="status_denied">Захват экрана не разрешён.</string>
+    <string name="status_overlay">Разрешите «Поверх других приложений», вернитесь и снова нажмите ВКЛЮЧИТЬ.</string>
+    <string name="status_stopped">PLUMI остановлен.</string>
+    <string name="version_line">Версия %1$s · Экспериментальная.</string>
+    <string name="gallery_reading">Чтение и перевод… (при первом запуске загружается модель)</string>
+    <string name="gallery_error">Ошибка: %1$s</string>
+    <string name="svc_title">PLUMI · нажмите, чтобы остановить</string>
+    <string name="svc_starting">Запуск…</string>
+    <string name="svc_active">Работает. Не двигайте экран несколько секунд.</string>
+    <string name="svc_paused">Пауза.</string>
+    <string name="svc_noframe">Изображение с экрана не поступает. Прокрутите что-нибудь в приложении.</string>
+    <string name="svc_waiting">Ожидание, пока экран замрёт…</string>
+    <string name="svc_busy">Чтение и перевод…</string>
+    <string name="svc_black">Чёрный экран: похоже, это приложение блокирует захват.</string>
+    <string name="svc_error">Ошибка: %1$s</string>
+    <string name="channel_name">PLUMI работает</string>
+    <string name="info_none">Я не нашёл текст на экране.</string>
+    <string name="info_only_button">Был только текст кнопки PLUMI.</string>
+    <string name="info_same">Текст уже на целевом языке (%1$s).</string>
+    <string name="info_done">Переведено текстов: %1$d (%2$s → %3$s).</string>
+    <string name="donate_title">Угостите разработчика кофе ☕</string>
+    <string name="donate_text">PLUMI бесплатен на 100 % и останется таким. Поддержка по желанию; всё работает так же.</string>
+    <string name="donate_button">Поддержать PLUMI</string>
+    <string name="elite_title">Elite-OCR</string>
+    <string name="elite_sub">Более точное чтение, но медленнее и сильнее расходует батарею</string>
+    <string name="novel_title">Режим романа</string>
+    <string name="novel_sub">Объединяет близкие строки в один абзац</string>
+    <string name="glossary_label">Глоссарий (оригинал=перевод, по одной записи в строке)</string>
+</resources>

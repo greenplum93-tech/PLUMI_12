@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="card_title">Your reading companion</string>
+    <string name="card_desc">Translation for manga, manhwa, manhua, webtoons and comics.</string>
+    <string name="tag_noads">No ads</string>
+    <string name="tag_nosub">No subscription</string>
+    <string name="tag_private">Private</string>
+    <string name="sec_languages">LANGUAGES</string>
+    <string name="sec_reading">READING</string>
+    <string name="sec_appearance">APPEARANCE</string>
+    <string name="lbl_source">Source language</string>
+    <string name="lbl_target">Translate to</string>
+    <string name="lbl_ui">Interface language</string>
+    <string name="auto_detect">Detect automatically</string>
+    <string name="wifi_title">Download on Wi-Fi only</string>
+    <string name="wifi_sub">Language models are downloaded only once</string>
+    <string name="test_image">Try with an image</string>
+    <string name="palette_title">Plum palette</string>
+    <string name="sw_plum">Plum</string>
+    <string name="sw_purple">Purple</string>
+    <string name="sw_green">Green</string>
+    <string name="sw_lavender">Lavender</string>
+    <string name="btn_activate">ACTIVATE PLUMI</string>
+    <string name="btn_stop">Stop</string>
+    <string name="status_ready">Ready to set up</string>
+    <string name="status_active">PLUMI is active. Open your comic.</string>
+    <string name="status_denied">Screen capture was not authorized.</string>
+    <string name="status_overlay">Allow “Display over other apps”, come back and tap ACTIVATE again.</string>
+    <string name="status_stopped">PLUMI stopped.</string>
+    <string name="version_line">Version %1$s · Experimental.</string>
+    <string name="gallery_reading">Reading and translating… (the first time it downloads the model)</string>
+    <string name="gallery_error">Error: %1$s</string>
+    <string name="svc_title">PLUMI · tap here to stop</string>
+    <string name="svc_starting">Starting…</string>
+    <string name="svc_active">Active. Keep the screen still for a few seconds.</string>
+    <string name="svc_paused">Paused.</string>
+    <string name="svc_noframe">No image is coming from the screen. Scroll something in the app.</string>
+    <string name="svc_waiting">Waiting for the screen to stay still…</string>
+    <string name="svc_busy">Reading and translating…</string>
+    <string name="svc_black">Black screen: this app seems to block screen capture.</string>
+    <string name="svc_error">Error: %1$s</string>
+    <string name="channel_name">PLUMI active</string>
+    <string name="info_none">I found no text on the screen.</string>
+    <string name="info_only_button">There was only text from the PLUMI button.</string>
+    <string name="info_same">The text is already in the target language (%1$s).</string>
+    <string name="info_done">%1$d texts translated (%2$s → %3$s).</string>
+    <string name="donate_title">Buy the developer a coffee ☕</string>
+    <string name="donate_text">PLUMI is and will stay 100% free. Support is optional; everything works the same either way.</string>
+    <string name="donate_button">Support PLUMI</string>
+    <string name="elite_title">Elite OCR</string>
+    <string name="elite_sub">More accurate reading, but slower and uses more battery</string>
+    <string name="novel_title">Novel mode</string>
+    <string name="novel_sub">Merges nearby lines into one paragraph</string>
+    <string name="glossary_label">Glossary (original=translation, one per line)</string>
+</resources>

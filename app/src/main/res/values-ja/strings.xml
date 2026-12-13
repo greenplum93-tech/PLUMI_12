@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="card_title">あなたの読書パートナー</string>
+    <string name="card_desc">マンガ、マンファ、ウェブトゥーン、コミックを翻訳します。</string>
+    <string name="tag_noads">広告なし</string>
+    <string name="tag_nosub">サブスクなし</string>
+    <string name="tag_private">プライバシー重視</string>
+    <string name="sec_languages">言語</string>
+    <string name="sec_reading">読書</string>
+    <string name="sec_appearance">外観</string>
+    <string name="lbl_source">元の言語</string>
+    <string name="lbl_target">翻訳先</string>
+    <string name="lbl_ui">表示言語</string>
+    <string name="auto_detect">自動検出</string>
+    <string name="wifi_title">Wi-Fi接続時のみダウンロード</string>
+    <string name="wifi_sub">言語モデルのダウンロードは1回だけです</string>
+    <string name="test_image">画像でテスト</string>
+    <string name="palette_title">プラムのパレット</string>
+    <string name="sw_plum">プラム</string>
+    <string name="sw_purple">紫</string>
+    <string name="sw_green">緑</string>
+    <string name="sw_lavender">ラベンダー</string>
+    <string name="btn_activate">PLUMIを有効にする</string>
+    <string name="btn_stop">停止</string>
+    <string name="status_ready">設定の準備ができました</string>
+    <string name="status_active">PLUMIが動作中です。コミックを開いてください。</string>
+    <string name="status_denied">画面キャプチャが許可されませんでした。</string>
+    <string name="status_overlay">「他のアプリの上に重ねて表示」を許可して戻り、もう一度「有効にする」を押してください。</string>
+    <string name="status_stopped">PLUMIを停止しました。</string>
+    <string name="version_line">バージョン %1$s ・実験版</string>
+    <string name="gallery_reading">読み取り・翻訳中…（初回はモデルをダウンロードします）</string>
+    <string name="gallery_error">エラー: %1$s</string>
+    <string name="svc_title">PLUMI ・ここをタップして停止</string>
+    <string name="svc_starting">起動中…</string>
+    <string name="svc_active">動作中。画面を数秒間そのままにしてください。</string>
+    <string name="svc_paused">一時停止中</string>
+    <string name="svc_noframe">画面の映像が届いていません。アプリ内で何かスクロールしてください。</string>
+    <string name="svc_waiting">画面が静止するのを待っています…</string>
+    <string name="svc_busy">読み取り・翻訳中…</string>
+    <string name="svc_black">黒い画面：このアプリは画面キャプチャを禁止しているようです。</string>
+    <string name="svc_error">エラー: %1$s</string>
+    <string name="channel_name">PLUMI 動作中</string>
+    <string name="info_none">画面にテキストが見つかりませんでした。</string>
+    <string name="info_only_button">PLUMIのボタンの文字しかありませんでした。</string>
+    <string name="info_same">テキストはすでに翻訳先の言語です（%1$s）。</string>
+    <string name="info_done">%1$d 件のテキストを翻訳しました（%2$s → %3$s）。</string>
+    <string name="donate_title">開発者にコーヒーをおごる ☕</string>
+    <string name="donate_text">PLUMIは100％無料で、これからも変わりません。支援は任意で、支援しなくてもすべて使えます。</string>
+    <string name="donate_button">PLUMIを応援する</string>
+    <string name="elite_title">エリートOCR</string>
+    <string name="elite_sub">より正確に読み取りますが、遅くなり電池も多く消費します</string>
+    <string name="novel_title">小説モード</string>
+    <string name="novel_sub">近い行を1つの段落にまとめます</string>
+    <string name="glossary_label">用語集（原文=訳、1行に1つ）</string>
+</resources>

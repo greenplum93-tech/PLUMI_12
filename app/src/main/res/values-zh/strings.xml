@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="card_title">你的阅读伙伴</string>
+    <string name="card_desc">翻译漫画、韩漫、国漫、条漫和各类连环画。</string>
+    <string name="tag_noads">无广告</string>
+    <string name="tag_nosub">无订阅</string>
+    <string name="tag_private">注重隐私</string>
+    <string name="sec_languages">语言</string>
+    <string name="sec_reading">阅读</string>
+    <string name="sec_appearance">外观</string>
+    <string name="lbl_source">源语言</string>
+    <string name="lbl_target">翻译成</string>
+    <string name="lbl_ui">界面语言</string>
+    <string name="auto_detect">自动检测</string>
+    <string name="wifi_title">仅在 Wi-Fi 下下载</string>
+    <string name="wifi_sub">语言模型只需下载一次</string>
+    <string name="test_image">用图片测试</string>
+    <string name="palette_title">李子配色</string>
+    <string name="sw_plum">李子紫</string>
+    <string name="sw_purple">紫色</string>
+    <string name="sw_green">绿色</string>
+    <string name="sw_lavender">薰衣草</string>
+    <string name="btn_activate">启用 PLUMI</string>
+    <string name="btn_stop">停止</string>
+    <string name="status_ready">可以开始设置</string>
+    <string name="status_active">PLUMI 已启用。请打开你的漫画。</string>
+    <string name="status_denied">未授权屏幕截取。</string>
+    <string name="status_overlay">请允许“显示在其他应用上层”，然后返回并再次点击“启用”。</string>
+    <string name="status_stopped">PLUMI 已停止。</string>
+    <string name="version_line">版本 %1$s · 实验版</string>
+    <string name="gallery_reading">正在识别并翻译…（首次会下载模型）</string>
+    <string name="gallery_error">错误：%1$s</string>
+    <string name="svc_title">PLUMI · 点按此处停止</string>
+    <string name="svc_starting">正在启动…</string>
+    <string name="svc_active">运行中。请让屏幕静止几秒钟。</string>
+    <string name="svc_paused">已暂停。</string>
+    <string name="svc_noframe">没有收到屏幕图像。请在应用中滚动一下。</string>
+    <string name="svc_waiting">正在等待屏幕静止…</string>
+    <string name="svc_busy">正在识别并翻译…</string>
+    <string name="svc_black">黑屏：此应用似乎禁止屏幕截取。</string>
+    <string name="svc_error">错误：%1$s</string>
+    <string name="channel_name">PLUMI 运行中</string>
+    <string name="info_none">屏幕上没有找到文字。</string>
+    <string name="info_only_button">只有 PLUMI 按钮上的文字。</string>
+    <string name="info_same">文字已经是目标语言（%1$s）。</string>
+    <string name="info_done">已翻译 %1$d 段文字（%2$s → %3$s）。</string>
+    <string name="donate_title">请开发者喝杯咖啡 ☕</string>
+    <string name="donate_text">PLUMI 完全免费，并将一直如此。支持完全自愿，不支持也能照常使用。</string>
+    <string name="donate_button">支持 PLUMI</string>
+    <string name="elite_title">精英 OCR</string>
+    <string name="elite_sub">识别更准确，但速度更慢、更耗电</string>
+    <string name="novel_title">小说模式</string>
+    <string name="novel_sub">将相邻的行合并为一个段落</string>
+    <string name="glossary_label">术语表（原文=译文，每行一条）</string>
+</resources>

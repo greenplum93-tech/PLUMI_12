@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="card_title">나만의 독서 동반자</string>
+    <string name="card_desc">망가, 만화, 웹툰, 코믹스를 번역합니다.</string>
+    <string name="tag_noads">광고 없음</string>
+    <string name="tag_nosub">구독 없음</string>
+    <string name="tag_private">개인정보 보호</string>
+    <string name="sec_languages">언어</string>
+    <string name="sec_reading">읽기</string>
+    <string name="sec_appearance">모양</string>
+    <string name="lbl_source">원본 언어</string>
+    <string name="lbl_target">번역할 언어</string>
+    <string name="lbl_ui">인터페이스 언어</string>
+    <string name="auto_detect">자동 감지</string>
+    <string name="wifi_title">Wi-Fi에서만 다운로드</string>
+    <string name="wifi_sub">언어 모델은 한 번만 다운로드됩니다</string>
+    <string name="test_image">이미지로 테스트</string>
+    <string name="palette_title">자두 색상 팔레트</string>
+    <string name="sw_plum">자두색</string>
+    <string name="sw_purple">보라</string>
+    <string name="sw_green">초록</string>
+    <string name="sw_lavender">라벤더</string>
+    <string name="btn_activate">PLUMI 켜기</string>
+    <string name="btn_stop">중지</string>
+    <string name="status_ready">설정 준비 완료</string>
+    <string name="status_active">PLUMI가 실행 중입니다. 만화를 열어 보세요.</string>
+    <string name="status_denied">화면 캡처가 허용되지 않았습니다.</string>
+    <string name="status_overlay">“다른 앱 위에 표시”를 허용한 뒤 돌아와서 켜기를 다시 누르세요.</string>
+    <string name="status_stopped">PLUMI가 중지되었습니다.</string>
+    <string name="version_line">버전 %1$s · 실험용</string>
+    <string name="gallery_reading">읽고 번역하는 중… (처음에는 모델을 다운로드합니다)</string>
+    <string name="gallery_error">오류: %1$s</string>
+    <string name="svc_title">PLUMI · 여기를 눌러 중지</string>
+    <string name="svc_starting">시작하는 중…</string>
+    <string name="svc_active">실행 중. 몇 초 동안 화면을 그대로 두세요.</string>
+    <string name="svc_paused">일시중지됨</string>
+    <string name="svc_noframe">화면 이미지가 들어오지 않습니다. 앱에서 무언가를 스크롤해 보세요.</string>
+    <string name="svc_waiting">화면이 멈추기를 기다리는 중…</string>
+    <string name="svc_busy">읽고 번역하는 중…</string>
+    <string name="svc_black">검은 화면: 이 앱이 화면 캡처를 차단하는 것 같습니다.</string>
+    <string name="svc_error">오류: %1$s</string>
+    <string name="channel_name">PLUMI 실행 중</string>
+    <string name="info_none">화면에서 텍스트를 찾지 못했습니다.</string>
+    <string name="info_only_button">PLUMI 버튼의 텍스트만 있었습니다.</string>
+    <string name="info_same">텍스트가 이미 대상 언어입니다(%1$s).</string>
+    <string name="info_done">텍스트 %1$d개를 번역했습니다(%2$s → %3$s).</string>
+    <string name="donate_title">개발자에게 커피 한 잔 사주기 ☕</string>
+    <string name="donate_text">PLUMI는 100% 무료이며 앞으로도 그렇습니다. 후원은 선택 사항이고, 하지 않아도 모두 똑같이 작동합니다.</string>
+    <string name="donate_button">PLUMI 후원하기</string>
+    <string name="elite_title">엘리트 OCR</string>
+    <string name="elite_sub">더 정확하게 읽지만 느리고 배터리를 더 사용합니다</string>
+    <string name="novel_title">소설 모드</string>
+    <string name="novel_sub">가까운 줄을 하나의 문단으로 합칩니다</string>
+    <string name="glossary_label">용어집(원문=번역, 한 줄에 하나)</string>
+</resources>

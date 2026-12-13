@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="card_title">رفيقك في القراءة</string>
+    <string name="card_desc">ترجمة المانغا والمانهوا والويبتون والقصص المصورة.</string>
+    <string name="tag_noads">بلا إعلانات</string>
+    <string name="tag_nosub">بلا اشتراك</string>
+    <string name="tag_private">خاص</string>
+    <string name="sec_languages">اللغات</string>
+    <string name="sec_reading">القراءة</string>
+    <string name="sec_appearance">المظهر</string>
+    <string name="lbl_source">لغة المصدر</string>
+    <string name="lbl_target">الترجمة إلى</string>
+    <string name="lbl_ui">لغة الواجهة</string>
+    <string name="auto_detect">الكشف تلقائيًا</string>
+    <string name="wifi_title">التنزيل عبر Wi-Fi فقط</string>
+    <string name="wifi_sub">تُنزَّل نماذج اللغة مرة واحدة فقط</string>
+    <string name="test_image">جرّب باستخدام صورة</string>
+    <string name="palette_title">لوحة ألوان البرقوق</string>
+    <string name="sw_plum">برقوقي</string>
+    <string name="sw_purple">بنفسجي</string>
+    <string name="sw_green">أخضر</string>
+    <string name="sw_lavender">خزامي</string>
+    <string name="btn_activate">تفعيل PLUMI</string>
+    <string name="btn_stop">إيقاف</string>
+    <string name="status_ready">جاهز للإعداد</string>
+    <string name="status_active">PLUMI يعمل. افتح القصة المصورة.</string>
+    <string name="status_denied">لم يتم السماح بالتقاط الشاشة.</string>
+    <string name="status_overlay">اسمح بـ «العرض فوق التطبيقات الأخرى»، ثم ارجع واضغط «تفعيل» مرة أخرى.</string>
+    <string name="status_stopped">تم إيقاف PLUMI.</string>
+    <string name="version_line">الإصدار %1$s · تجريبي.</string>
+    <string name="gallery_reading">جارٍ القراءة والترجمة… (في المرة الأولى يتم تنزيل النموذج)</string>
+    <string name="gallery_error">خطأ: %1$s</string>
+    <string name="svc_title">PLUMI · اضغط هنا للإيقاف</string>
+    <string name="svc_starting">جارٍ البدء…</string>
+    <string name="svc_active">يعمل. أبقِ الشاشة ثابتة لبضع ثوانٍ.</string>
+    <string name="svc_paused">متوقف مؤقتًا.</string>
+    <string name="svc_noframe">لا تصل صورة من الشاشة. حرّك شيئًا في التطبيق.</string>
+    <string name="svc_waiting">في انتظار ثبات الشاشة…</string>
+    <string name="svc_busy">جارٍ القراءة والترجمة…</string>
+    <string name="svc_black">شاشة سوداء: يبدو أن هذا التطبيق يمنع التقاط الشاشة.</string>
+    <string name="svc_error">خطأ: %1$s</string>
+    <string name="channel_name">PLUMI يعمل</string>
+    <string name="info_none">لم أجد أي نص على الشاشة.</string>
+    <string name="info_only_button">كان هناك فقط نص زر PLUMI.</string>
+    <string name="info_same">النص بلغة الوجهة بالفعل (%1$s).</string>
+    <string name="info_done">تمت ترجمة %1$d نصوص (%2$s ← %3$s).</string>
+    <string name="donate_title">ادعُ المطوّر إلى فنجان قهوة ☕</string>
+    <string name="donate_text">PLUMI مجاني بالكامل وسيبقى كذلك. الدعم اختياري، وكل شيء يعمل بالطريقة نفسها.</string>
+    <string name="donate_button">ادعم PLUMI</string>
+    <string name="elite_title">التعرّف الدقيق (Elite)</string>
+    <string name="elite_sub">قراءة أدق لكنها أبطأ وتستهلك بطارية أكثر</string>
+    <string name="novel_title">وضع الروايات</string>
+    <string name="novel_sub">يدمج الأسطر المتقاربة في فقرة واحدة</string>
+    <string name="glossary_label">المسرد (الأصل=الترجمة، واحد في كل سطر)</string>
+</resources>

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="card_title">Il tuo compagno di lettura</string>
+    <string name="card_desc">Traduzione di manga, manhwa, manhua, webtoon e fumetti.</string>
+    <string name="tag_noads">Senza pubblicità</string>
+    <string name="tag_nosub">Senza abbonamento</string>
+    <string name="tag_private">Privato</string>
+    <string name="sec_languages">LINGUE</string>
+    <string name="sec_reading">LETTURA</string>
+    <string name="sec_appearance">ASPETTO</string>
+    <string name="lbl_source">Lingua di origine</string>
+    <string name="lbl_target">Traduci in</string>
+    <string name="lbl_ui">Lingua dell’interfaccia</string>
+    <string name="auto_detect">Rileva automaticamente</string>
+    <string name="wifi_title">Scarica solo con Wi-Fi</string>
+    <string name="wifi_sub">I modelli linguistici vengono scaricati una sola volta</string>
+    <string name="test_image">Prova con un’immagine</string>
+    <string name="palette_title">Palette prugna</string>
+    <string name="sw_plum">Prugna</string>
+    <string name="sw_purple">Viola</string>
+    <string name="sw_green">Verde</string>
+    <string name="sw_lavender">Lavanda</string>
+    <string name="btn_activate">ATTIVA PLUMI</string>
+    <string name="btn_stop">Ferma</string>
+    <string name="status_ready">Pronto per la configurazione</string>
+    <string name="status_active">PLUMI è attivo. Apri il tuo fumetto.</string>
+    <string name="status_denied">L’acquisizione dello schermo non è stata autorizzata.</string>
+    <string name="status_overlay">Consenti «Mostra sopra altre app», torna indietro e tocca di nuovo ATTIVA.</string>
+    <string name="status_stopped">PLUMI fermato.</string>
+    <string name="version_line">Versione %1$s · Sperimentale.</string>
+    <string name="gallery_reading">Lettura e traduzione… (la prima volta scarica il modello)</string>
+    <string name="gallery_error">Errore: %1$s</string>
+    <string name="svc_title">PLUMI · tocca qui per fermare</string>
+    <string name="svc_starting">Avvio…</string>
+    <string name="svc_active">Attivo. Tieni lo schermo fermo per qualche secondo.</string>
+    <string name="svc_paused">In pausa.</string>
+    <string name="svc_noframe">Non arriva nessuna immagine dallo schermo. Scorri qualcosa nell’app.</string>
+    <string name="svc_waiting">In attesa che lo schermo resti fermo…</string>
+    <string name="svc_busy">Lettura e traduzione…</string>
+    <string name="svc_black">Schermo nero: questa app sembra bloccare l’acquisizione.</string>
+    <string name="svc_error">Errore: %1$s</string>
+    <string name="channel_name">PLUMI attivo</string>
+    <string name="info_none">Non ho trovato testo sullo schermo.</string>
+    <string name="info_only_button">C’era solo il testo del pulsante di PLUMI.</string>
+    <string name="info_same">Il testo è già nella lingua di destinazione (%1$s).</string>
+    <string name="info_done">%1$d testi tradotti (%2$s → %3$s).</string>
+    <string name="donate_title">Offri un caffè allo sviluppatore ☕</string>
+    <string name="donate_text">PLUMI è e resterà gratuito al 100%. Il supporto è facoltativo; tutto funziona allo stesso modo.</string>
+    <string name="donate_button">Sostieni PLUMI</string>
+    <string name="elite_title">OCR Elite</string>
+    <string name="elite_sub">Lettura più precisa, ma più lenta e consuma più batteria</string>
+    <string name="novel_title">Modalità romanzo</string>
+    <string name="novel_sub">Unisce le righe vicine in un unico paragrafo</string>
+    <string name="glossary_label">Glossario (originale=traduzione, una per riga)</string>
+</resources>

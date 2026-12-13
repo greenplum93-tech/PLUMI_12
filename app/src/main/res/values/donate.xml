@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+      Enlace de apoyo voluntario (Ko-fi, PayPal.me, etc.). Debe empezar con https://
+      Si se deja VACÍO, la tarjeta "Invítame un café" NO aparece en la app.
+      Para la versión de Google Play déjalo vacío (sus reglas de pago no permiten enlaces externos).
+    -->
+    <string name="donate_url" translatable="false">https://ko-fi.com/greenplum359</string>
+</resources>
